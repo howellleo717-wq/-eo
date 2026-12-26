@@ -1,0 +1,434 @@
+<div class="column-layout layout-contacts-root">
+  <div class="row-layout row-layout_1">
+    <div class="column-layout column-layout_1">
+      <div class="column-layout phonebook-directory-toolbar">
+        <div class="row-layout row-layout_2">
+          <div class="column-layout column-layout_2">
+            <div class="row-layout row-layout_3">
+              <h3 class="content">
+                Contacts
+              </h3>
+              <igx-badge value="148 Directory Entries" class="directory-entries"></igx-badge>
+              <igx-badge type="info" value="8 Speed Dials" class="directory-entries"></igx-badge>
+            </div>
+            <p class="text">
+              Browse company directory, assign VIP speed dial numbers, and trigger instant one-tap voice calls.
+            </p>
+          </div>
+          <div class="row-layout row-layout_4">
+            <button igxButton="outlined" type="button" (click)="snackbar.toggle()" class="sync-directory">
+              <igx-icon class="icon">
+                sync
+              </igx-icon>
+              <span>Sync Directory</span>
+            </button>
+            <button igxButton="contained" type="button" (click)="addNewContact.toggle()" class="add-contact">
+              <igx-icon class="icon_1">
+                person_add
+              </igx-icon>
+              <span>Add Contact</span>
+            </button>
+          </div>
+        </div>
+        <div class="row-layout row-layout_5">
+          <igx-input-group type="search" class="input">
+            <igx-prefix>
+              <igx-icon class="icon_2">
+                search
+              </igx-icon>
+            </igx-prefix>
+            <input type="search" [(ngModel)]="value" placeholder="Search contacts by name, phone number, extension, or department..." igxInput />
+            <label igxLabel>Search</label>
+          </igx-input-group>
+          <div class="row-layout row-layout_6">
+            <igx-chip class="all-contacts">
+              <igx-prefix>
+                <igx-icon class="icon_3">
+                  place
+                </igx-icon>
+              </igx-prefix>
+              All Contacts
+            </igx-chip>
+            <igx-chip class="all-contacts">
+              <igx-prefix>
+                <igx-icon class="icon_3">
+                  place
+                </igx-icon>
+              </igx-prefix>
+              Speed Dial &amp; VIP
+            </igx-chip>
+            <igx-chip class="all-contacts">
+              <igx-prefix>
+                <igx-icon class="icon_3">
+                  place
+                </igx-icon>
+              </igx-prefix>
+              Internal Extensions
+            </igx-chip>
+            <igx-chip class="all-contacts">
+              <igx-prefix>
+                <igx-icon class="icon_3">
+                  place
+                </igx-icon>
+              </igx-prefix>
+              Frequent Callers
+            </igx-chip>
+          </div>
+        </div>
+      </div>
+      <div class="column-layout speed-dial-and-vip-contacts">
+        <div class="row-layout row-layout_7">
+          <div class="column-layout column-layout_3">
+            <div class="row-layout row-layout_8">
+              <igx-icon class="icon_4">
+                star
+              </igx-icon>
+              <h5 class="content">
+                Speed Dial &amp; VIP Priority Contacts
+              </h5>
+            </div>
+            <p class="ig-typography__body-2 text">
+              Designated numerical hotkeys for rapid one-tap dialing and immediate live call routing.
+            </p>
+          </div>
+          <p class="ig-typography__caption content">
+            Press and hold Keypad #1-4 for rapid dispatch
+          </p>
+        </div>
+        <div class="row-layout row-layout_9">
+          <igx-card class="elena-vance">
+            <igx-card-media height="200px">
+              <img src="/assets/professional-business-colleagu-908ede5706c8.png" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Elena Vance
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                +1 (555) 019-2834
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_4">
+                <div class="row-layout row-layout_10">
+                  <igx-badge value="Speed Dial #1" class="directory-entries"></igx-badge>
+                  <igx-badge type="success" value="Available" class="directory-entries"></igx-badge>
+                </div>
+                <p class="ig-typography__body-2 text">
+                  Director of Operations • Ext 101
+                </p>
+                <p class="ig-typography__caption content">
+                  e.vance&#64;telecom.internal
+                </p>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart>
+                <button igxButton="contained" type="button" [routerLink]="[`/keypad`]" class="direct-call">
+                  <igx-icon class="icon_1">
+                    call
+                  </igx-icon>
+                  <span>Direct Call</span>
+                </button>
+              </ng-container>
+              <ng-container igxEnd>
+                <button igxIconButton="flat" (click)="snackbar.toggle()" class="icon-button">
+                  <igx-icon class="icon_5">
+                    star
+                  </igx-icon>
+                </button>
+                <button igxIconButton="flat" (click)="snackbar.toggle()" class="icon-button_1">
+                  <igx-icon class="icon_6">
+                    more_vert
+                  </igx-icon>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="elena-vance">
+            <igx-card-header>
+              <div igxCardThumbnail>
+                <igx-avatar src="/assets/senior-male-executive-portrait-639331846b6e.png" shape="circle" class="avatar"></igx-avatar>
+              </div>
+              <h3 igxCardHeaderTitle>
+                Marcus Brody
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                +1 (555) 014-9921
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_4">
+                <div class="row-layout row-layout_10">
+                  <igx-badge value="Speed Dial #2" class="directory-entries"></igx-badge>
+                  <igx-badge type="warning" value="In Call" class="directory-entries"></igx-badge>
+                </div>
+                <p class="ig-typography__body-2 text">
+                  Emergency Response Lead • Ext 102
+                </p>
+                <p class="ig-typography__caption content">
+                  m.brody&#64;telecom.internal
+                </p>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart>
+                <button igxButton="contained" type="button" [routerLink]="[`/keypad`]" class="direct-call">
+                  <igx-icon class="icon_1">
+                    call
+                  </igx-icon>
+                  <span>Direct Call</span>
+                </button>
+              </ng-container>
+              <ng-container igxEnd>
+                <button igxIconButton="flat" (click)="snackbar.toggle()" class="icon-button">
+                  <igx-icon class="icon_5">
+                    star
+                  </igx-icon>
+                </button>
+                <button igxIconButton="flat" (click)="snackbar.toggle()" class="icon-button_1">
+                  <igx-icon class="icon_6">
+                    more_vert
+                  </igx-icon>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="elena-vance">
+            <igx-card-header>
+              <div igxCardThumbnail>
+                <igx-avatar src="/assets/confident-asian-woman-software-41209813ecfb.png" shape="circle" class="avatar"></igx-avatar>
+              </div>
+              <h3 igxCardHeaderTitle>
+                Aaliyah Chen
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                +1 (555) 018-7742
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_4">
+                <div class="row-layout row-layout_10">
+                  <igx-badge value="Speed Dial #3" class="directory-entries"></igx-badge>
+                  <igx-badge type="success" value="Available" class="directory-entries"></igx-badge>
+                </div>
+                <p class="ig-typography__body-2 text">
+                  Network Systems Engineer • Ext 103
+                </p>
+                <p class="ig-typography__caption content">
+                  a.chen&#64;telecom.internal
+                </p>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart>
+                <button igxButton="contained" type="button" [routerLink]="[`/keypad`]" class="direct-call">
+                  <igx-icon class="icon_1">
+                    call
+                  </igx-icon>
+                  <span>Direct Call</span>
+                </button>
+              </ng-container>
+              <ng-container igxEnd>
+                <button igxIconButton="flat" (click)="snackbar.toggle()" class="icon-button">
+                  <igx-icon class="icon_5">
+                    star
+                  </igx-icon>
+                </button>
+                <button igxIconButton="flat" (click)="snackbar.toggle()" class="icon-button_1">
+                  <igx-icon class="icon_6">
+                    more_vert
+                  </igx-icon>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+        </div>
+      </div>
+      <div class="column-layout all-directory-contacts">
+        <div class="row-layout row-layout_7">
+          <div class="column-layout column-layout_3">
+            <h5 class="content">
+              Phonebook Directory
+            </h5>
+            <p class="ig-typography__body-2 text">
+              Complete listing with caller ID profiles, direct audio call initiation, and voicemail forwarding.
+            </p>
+          </div>
+          <div class="row-layout row-layout_11">
+            <igx-buttongroup class="button-group">
+              <button igxButton (click)="snackbar.toggle()">
+                Name A-Z
+              </button>
+              <button igxButton (click)="snackbar.toggle()">
+                Speed Dial #
+              </button>
+              <button igxButton (click)="snackbar.toggle()">
+                Recent Calls
+              </button>
+            </igx-buttongroup>
+          </div>
+        </div>
+        <div class="row-layout row-layout_12">
+          @for (item of callerDirectoryContactsCallerDirectory; track item) {
+            <igx-card class="card">
+              <igx-card-header>
+                <div igxCardThumbnail>
+                  <igx-avatar [src]="item.avatarUrl ?? ''" shape="circle" class="avatar"></igx-avatar>
+                </div>
+                <h3 igxCardHeaderTitle>
+                  {{ item.fullName }}
+                </h3>
+                <h5 igxCardHeaderSubtitle>
+                  {{ item.phoneNumber }}
+                </h5>
+              </igx-card-header>
+              <igx-card-content>
+                <div class="column-layout column-layout_5">
+                  <div class="row-layout row-layout_13">
+                    <igx-icon class="icon_7">
+                      email
+                    </igx-icon>
+                    <p class="ig-typography__body-2 text_1">
+                      {{ item.email }}
+                    </p>
+                  </div>
+                  <div class="row-layout row-layout_10">
+                    <div class="row-layout row-layout_14">
+                      <p class="ig-typography__caption content">
+                        Speed Dial:
+                      </p>
+                      <igx-badge [value]="item.speedDialIndex?.toString() ?? ''" class="directory-entries"></igx-badge>
+                    </div>
+                    <div class="row-layout row-layout_15">
+                      <igx-icon class="icon_4">
+                        verified_user
+                      </igx-icon>
+                      <p class="ig-typography__caption caller-id-verified">
+                        Caller ID Verified
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </igx-card-content>
+              <igx-card-actions>
+                <ng-container igxStart>
+                  <button igxButton="contained" type="button" [routerLink]="[`/keypad`]" class="call-now">
+                    <igx-icon class="icon_1">
+                      phone
+                    </igx-icon>
+                    <span>Call Now</span>
+                  </button>
+                  <button igxButton="outlined" type="button" (click)="snackbar.toggle()" class="message">
+                    <igx-icon class="icon">
+                      chat
+                    </igx-icon>
+                    <span>Message</span>
+                  </button>
+                </ng-container>
+                <ng-container igxEnd>
+                  <button igxIconButton="flat" (click)="snackbar.toggle()" class="icon-button_2">
+                    <igx-icon>
+                      star_border
+                    </igx-icon>
+                  </button>
+                  <button igxIconButton="flat" [routerLink]="[`/voicemail`]" class="icon-button_3">
+                    <igx-icon class="icon_6">
+                      voicemail
+                    </igx-icon>
+                  </button>
+                  <button igxIconButton="flat" (click)="snackbar.toggle()" class="icon-button_3">
+                    <igx-icon class="icon_6">
+                      more_vert
+                    </igx-icon>
+                  </button>
+                </ng-container>
+              </igx-card-actions>
+            </igx-card>
+          }
+        </div>
+      </div>
+      <igx-dialog [closeOnOutsideSelect]="true" #addNewContact class="add-new-contact">
+        <igx-dialog-title>
+          Add New Contact
+        </igx-dialog-title>
+        <ng-container>
+          <div class="column-layout column-layout_6">
+            <p class="ig-typography__body-2 text">
+              Enter personal communication details to register caller ID and assign rapid speed dial hotkeys.
+            </p>
+            <igx-input-group type="border" class="full-name">
+              <igx-prefix>
+                <igx-icon class="icon_2">
+                  person
+                </igx-icon>
+              </igx-prefix>
+              <input type="text" [(ngModel)]="value1" placeholder="e.g. Liam Gallagher" required="true" igxInput #igxInput="igxInput" />
+              <label igxLabel>Full Name</label>
+              @if (!igxInput.isValid && igxInput.nativeElement.validity.valueMissing) {
+                <igx-hint>This field is required</igx-hint>
+              }
+            </igx-input-group>
+            <igx-input-group type="border" class="full-name">
+              <igx-prefix>
+                <igx-icon class="icon_2">
+                  call
+                </igx-icon>
+              </igx-prefix>
+              <input type="tel" [(ngModel)]="value2" placeholder="+1 (555) 000-0000" required="true" igxInput #igxInput1="igxInput" />
+              <label igxLabel>Phone Number</label>
+              @if (!igxInput1.isValid && igxInput1.nativeElement.validity.valueMissing) {
+                <igx-hint>This field is required</igx-hint>
+              }
+            </igx-input-group>
+            <igx-input-group type="border" class="full-name">
+              <igx-prefix>
+                <igx-icon class="icon_2">
+                  email
+                </igx-icon>
+              </igx-prefix>
+              <input type="email" [(ngModel)]="value3" placeholder="name@telecom.com" igxInput />
+              <label igxLabel>Email Address</label>
+            </igx-input-group>
+            <igx-input-group type="border" class="full-name">
+              <igx-prefix>
+                <igx-icon class="icon_2">
+                  dialpad
+                </igx-icon>
+              </igx-prefix>
+              <input type="number" [ngModel]="value4" placeholder="e.g. 5" igxInput (ngModelChange)="value4 = stringToNumber($event)" />
+              <label igxLabel>Speed Dial Key Number (1-99)</label>
+            </igx-input-group>
+            <div class="row-layout row-layout_16">
+              <div class="column-layout column-layout_7">
+                <p class="content">
+                  Pin to VIP Favorites
+                </p>
+                <p class="ig-typography__caption content">
+                  Displays on the Speed Dial top bar and dialer quick bar
+                </p>
+              </div>
+              <igx-switch class="switch">
+                Label
+              </igx-switch>
+            </div>
+          </div>
+        </ng-container>
+        <igx-dialog-actions>
+          <button igxButton="outlined" type="button" (click)="addNewContact.toggle()" class="cancel">
+            Cancel
+          </button>
+          <button igxButton="contained" type="button" (click)="addNewContact.toggle()" class="direct-call">
+            <igx-icon class="icon_1">
+              save
+            </igx-icon>
+            <span>Save Contact</span>
+          </button>
+        </igx-dialog-actions>
+      </igx-dialog>
+      <igx-snackbar actionText="Dismiss" (clicked)="snackbar.toggle()" #snackbar class="snackbar">
+        Phonebook directory synchronized successfully.
+      </igx-snackbar>
+    </div>
+  </div>
+</div>

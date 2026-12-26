@@ -1,0 +1,428 @@
+<div class="column-layout layout-keypad-root">
+  <div class="row-layout row-layout_1">
+    <div class="column-layout column-layout_1">
+      <div class="column-layout dialer-header-and-line-status">
+        <div class="row-layout row-layout_2">
+          <div class="row-layout row-layout_3">
+            <img src="/assets/vibrant-cheerful-smiling-speec-602c73fe20af.png" alt="" class="image" />
+            <div class="column-layout column-layout_2">
+              <p class="ig-typography__overline vox-wave-cloud-calling">
+                VoxWave Cloud Calling
+              </p>
+              <h3 class="content">
+                Telephone Keypad &amp; Dialer
+              </h3>
+              <p class="ig-typography__body-2 content">
+                Dial telephone numbers, initiate voice calls, and manage active call audio controls.
+              </p>
+            </div>
+          </div>
+          <div class="row-layout row-layout_4">
+            <igx-badge type="success" value="VoLTE Line 1: Connected" class="vo-lte-line-1-connected"></igx-badge>
+            <igx-badge type="info" value="HD Voice 48 kHz" class="vo-lte-line-1-connected"></igx-badge>
+            <igx-badge value="TLS/SRTP Encrypted" class="vo-lte-line-1-connected"></igx-badge>
+          </div>
+        </div>
+        <div class="row-layout row-layout_5">
+          <igx-input-group type="border" class="phone-number">
+            <igx-prefix>
+              <igx-icon class="icon">
+                dialpad
+              </igx-icon>
+            </igx-prefix>
+            <input type="tel" [(ngModel)]="dialedPhoneNumber" placeholder="+1 (555) 019-2834" igxInput />
+            <label igxLabel>Phone Number</label>
+          </igx-input-group>
+          <button igxButton="outlined" type="button" class="clear-number">
+            <igx-icon class="icon_1">
+              backspace
+            </igx-icon>
+            <span>Clear Number</span>
+          </button>
+          <button igxButton="outlined" type="button" (click)="snackbar.toggle()" class="clear-number">
+            <igx-icon class="icon_1">
+              content_paste
+            </igx-icon>
+            <span>Paste</span>
+          </button>
+        </div>
+      </div>
+      <div class="column-layout telephone-keypad-matrix">
+        <div class="column-layout column-layout_3">
+          <h5 class="content_1">
+            Telephone Keypad
+          </h5>
+          <p class="ig-typography__body-2 content_1">
+            Tap tactile dial buttons for one-touch digit dialing and touch-tone audio feedback
+          </p>
+        </div>
+        <div class="row-layout row-layout_6">
+          <div class="column-layout column-layout_4">
+            <div class="grid-layout">
+              <button igxButton="outlined" type="button" [routerLink]="[`/voicemail`]" class="voicemail">
+                1  VOICEMAIL
+              </button>
+              <button igxButton="outlined" type="button" (click)="snackbar.toggle()" class="abc">
+                2  ABC
+              </button>
+              <button igxButton="outlined" type="button" (click)="snackbar.toggle()" class="def">
+                3  DEF
+              </button>
+              <button igxButton="outlined" type="button" (click)="snackbar.toggle()" class="ghi">
+                4  GHI
+              </button>
+              <button igxButton="outlined" type="button" (click)="snackbar.toggle()" class="jkl">
+                5  JKL
+              </button>
+              <button igxButton="outlined" type="button" (click)="snackbar.toggle()" class="mno">
+                6  MNO
+              </button>
+              <button igxButton="outlined" type="button" (click)="snackbar.toggle()" class="pqrs">
+                7  PQRS
+              </button>
+              <button igxButton="outlined" type="button" (click)="snackbar.toggle()" class="tuv">
+                8  TUV
+              </button>
+              <button igxButton="outlined" type="button" (click)="snackbar.toggle()" class="wxyz">
+                9  WXYZ
+              </button>
+              <button igxButton="outlined" type="button" (click)="snackbar.toggle()" class="tone">
+                *  TONE
+              </button>
+              <button igxButton="outlined" type="button" (click)="snackbar.toggle()" class="button">
+                0  +
+              </button>
+              <button igxButton="outlined" type="button" (click)="snackbar.toggle()" class="hold">
+                #  HOLD
+              </button>
+            </div>
+            <div class="row-layout row-layout_7">
+              <button igxButton="contained" type="button" (click)="activeVoiceCall.toggle()" class="start-call">
+                <igx-icon class="icon_2">
+                  call
+                </igx-icon>
+                <span>Start Call</span>
+              </button>
+              <button igxButton="outlined" type="button" (click)="activeVoiceCall.toggle()" class="redial-last">
+                <igx-icon class="icon_1">
+                  replay
+                </igx-icon>
+                <span>Redial Last</span>
+              </button>
+              <button igxButton="outlined" type="button" [routerLink]="[`/contacts`]" class="redial-last">
+                <igx-icon class="icon_1">
+                  bolt
+                </igx-icon>
+                <span>Speed Dial</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="column-layout dialer-header-and-line-status">
+        <div class="column-layout column-layout_5">
+          <h5 class="content">
+            In-Call Audio Controls &amp; Routing
+          </h5>
+          <p class="ig-typography__body-2 content">
+            Configure active voice transmission settings, audio routes, and line holding
+          </p>
+        </div>
+        <div class="row-layout row-layout_8">
+          <igx-card class="microphone-input">
+            <igx-card-header>
+              <div igxCardThumbnail>
+                <igx-avatar shape="rounded" class="avatar avatar_5">
+                  <igx-icon class="icon_3">
+                    mic_off
+                  </igx-icon>
+                </igx-avatar>
+              </div>
+              <h3 igxCardHeaderTitle>
+                Microphone Input
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Voice transmission
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_6">
+                <p class="ig-typography__caption content">
+                  Mute microphone input during active call
+                </p>
+                <igx-switch [(ngModel)]="isMicrophoneMuted" class="mute-microphone">
+                  Mute Microphone
+                </igx-switch>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="microphone-input">
+            <igx-card-header>
+              <div igxCardThumbnail>
+                <igx-avatar shape="rounded" class="avatar_1 avatar_1_1">
+                  <igx-icon class="icon_2">
+                    volume_up
+                  </igx-icon>
+                </igx-avatar>
+              </div>
+              <h3 igxCardHeaderTitle>
+                Speaker Output
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Audio route
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_6">
+                <p class="ig-typography__caption content">
+                  Switch from headset to loudspeaker mode
+                </p>
+                <igx-switch [(ngModel)]="isSpeakerphoneActive" class="mute-microphone">
+                  Speakerphone
+                </igx-switch>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="microphone-input">
+            <igx-card-header>
+              <div igxCardThumbnail>
+                <igx-avatar shape="rounded" class="avatar_2 avatar_2_1">
+                  <igx-icon class="icon_4">
+                    pause_circle
+                  </igx-icon>
+                </igx-avatar>
+              </div>
+              <h3 igxCardHeaderTitle>
+                Call Hold
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Line state
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_6">
+                <p class="ig-typography__caption content">
+                  Stream comfort tones and pause voice feed
+                </p>
+                <igx-switch class="mute-microphone">
+                  Hold
+                </igx-switch>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="microphone-input">
+            <igx-card-header>
+              <div igxCardThumbnail>
+                <igx-avatar shape="rounded" class="avatar_3 avatar_3_1">
+                  <igx-icon class="icon_5">
+                    fiber_manual_record
+                  </igx-icon>
+                </igx-avatar>
+              </div>
+              <h3 igxCardHeaderTitle>
+                Call Recording
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Audio capture
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_6">
+                <p class="ig-typography__caption content">
+                  Archive dual-channel audio with transcript
+                </p>
+                <igx-switch class="mute-microphone">
+                  Call Recording
+                </igx-switch>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+        </div>
+      </div>
+      <div class="column-layout dialer-header-and-line-status">
+        <div class="column-layout column-layout_5">
+          <h5 class="content">
+            Active Call Session Review
+          </h5>
+          <p class="ig-typography__body-2 content">
+            Pre-call verification of destination number, carrier routing, and selected audio channels
+          </p>
+        </div>
+        <div class="column-layout column-layout_7">
+          <div class="row-layout row-layout_9">
+            <div class="column-layout column-layout_8">
+              <p class="ig-typography__caption content">
+                Destination Phone Number
+              </p>
+              <p class="content_2">
+                {{ dialedPhoneNumber }}
+              </p>
+            </div>
+            <div class="row-layout row-layout_4">
+              <igx-chip class="carrier-vo-lte-primary-sim-1">
+                <igx-prefix>
+                  <igx-icon class="icon_6">
+                    sim_card
+                  </igx-icon>
+                </igx-prefix>
+                Carrier: VoLTE Primary (SIM 1)
+              </igx-chip>
+              <igx-chip class="carrier-vo-lte-primary-sim-1">
+                <igx-prefix>
+                  <igx-icon class="icon_6">
+                    verified_user
+                  </igx-icon>
+                </igx-prefix>
+                Caller ID: Verified Enterprise
+              </igx-chip>
+            </div>
+          </div>
+          <div class="row-layout row-layout_10">
+            <div class="column-layout column-layout_9">
+              <p class="ig-typography__caption content">
+                Microphone Mute Status
+              </p>
+              <p class="text_1">
+                {{ isMicrophoneMuted }}
+              </p>
+            </div>
+            <div class="column-layout column-layout_9">
+              <p class="ig-typography__caption content">
+                Speakerphone Audio Route
+              </p>
+              <p class="text_1">
+                {{ isSpeakerphoneActive }}
+              </p>
+            </div>
+            <div class="column-layout column-layout_9">
+              <p class="ig-typography__caption content">
+                Call Duration Status
+              </p>
+              <p class="text_1">
+                Standby (Ready to connect)
+              </p>
+            </div>
+            <div class="column-layout column-layout_9">
+              <p class="ig-typography__caption content">
+                Security Protocol
+              </p>
+              <p class="text_1">
+                AES-256 SRTP Encrypted
+              </p>
+            </div>
+          </div>
+          <div class="row-layout row-layout_11">
+            <button igxButton="contained" type="button" (click)="activeVoiceCall.toggle()" class="start-call_1">
+              <igx-icon class="icon_2">
+                call
+              </igx-icon>
+              <span>Start Call</span>
+            </button>
+            <button igxButton="outlined" type="button" [routerLink]="[`/contacts`]" class="speed-dial">
+              <igx-icon class="icon_7">
+                star
+              </igx-icon>
+              <span>Speed Dial</span>
+            </button>
+            <button igxButton="outlined" type="button" [routerLink]="[`/contacts`]" class="speed-dial">
+              <igx-icon class="icon_7">
+                person_add
+              </igx-icon>
+              <span>Add to Contacts</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <igx-dialog [closeOnOutsideSelect]="true" #activeVoiceCall class="active-voice-call">
+        <igx-dialog-title>
+          Active Voice Call
+        </igx-dialog-title>
+        <ng-container>
+          <div class="column-layout column-layout_10">
+            <igx-avatar shape="circle" class="avatar_4 avatar_4_1">
+              <igx-icon class="icon_2">
+                account_circle
+              </igx-icon>
+            </igx-avatar>
+            <div class="column-layout column-layout_3">
+              <h5 class="content_1">
+                Caller ID: Direct Line
+              </h5>
+              <p class="text_2">
+                +1 (555) 019-2834
+              </p>
+            </div>
+            <div class="row-layout row-layout_12">
+              <igx-badge type="info" value="VoLTE Primary" class="vo-lte-line-1-connected"></igx-badge>
+              <igx-badge type="success" value="HD Voice" class="vo-lte-line-1-connected"></igx-badge>
+              <igx-badge type="warning" value="Call Recording" class="vo-lte-line-1-connected"></igx-badge>
+            </div>
+            <div class="column-layout column-layout_11">
+              <p class="ig-typography__overline content">
+                Call Duration
+              </p>
+              <h3 class="content_2">
+                00:04:12
+              </h3>
+            </div>
+            <div class="row-layout row-layout_13">
+              <button igxIconButton="contained" (click)="snackbar.toggle()" class="icon-button">
+                <igx-icon class="icon_2">
+                  mic_off
+                </igx-icon>
+              </button>
+              <button igxIconButton="outlined" (click)="snackbar.toggle()" class="icon-button_1">
+                <igx-icon class="icon_8">
+                  dialpad
+                </igx-icon>
+              </button>
+              <button igxIconButton="contained" (click)="snackbar.toggle()" class="icon-button">
+                <igx-icon class="icon_2">
+                  volume_up
+                </igx-icon>
+              </button>
+              <button igxIconButton="outlined" (click)="snackbar.toggle()" class="icon-button_1">
+                <igx-icon class="icon_8">
+                  pause
+                </igx-icon>
+              </button>
+            </div>
+          </div>
+        </ng-container>
+        <igx-dialog-actions>
+          <button igxButton="outlined" type="button" (click)="activeVoiceCall.toggle()" class="minimize">
+            <igx-icon class="icon_9">
+              vertical_align_bottom
+            </igx-icon>
+            <span>Minimize</span>
+          </button>
+          <button igxButton="contained" type="button" (click)="activeVoiceCall.toggle()" class="end-call">
+            <igx-icon class="icon_3">
+              call_end
+            </igx-icon>
+            <span>End Call</span>
+          </button>
+        </igx-dialog-actions>
+      </igx-dialog>
+      <igx-snackbar actionText="Dismiss" (clicked)="snackbar.toggle()" #snackbar class="snackbar">
+        Voice call initiated to destination number.
+      </igx-snackbar>
+    </div>
+  </div>
+</div>

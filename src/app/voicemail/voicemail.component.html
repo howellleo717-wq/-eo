@@ -1,0 +1,655 @@
+<div class="column-layout layout-voicemail-root">
+  <div class="row-layout row-layout_1">
+    <div class="column-layout column-layout_1">
+      <div class="column-layout voicemail-triage-toolbar">
+        <div class="row-layout row-layout_2">
+          <div class="column-layout column-layout_2">
+            <div class="row-layout row-layout_3">
+              <h3 class="content">
+                Voicemail
+              </h3>
+              <igx-badge value="3 UNHEARD" class="unheard"></igx-badge>
+            </div>
+            <p class="text">
+              Listen to recorded caller messages and read automated voice transcriptions.
+            </p>
+          </div>
+          <div class="row-layout header-actions-row-2">
+            <button igxButton="contained" type="button" (click)="initiateCallback.toggle()" class="call-back">
+              <igx-icon class="icon">
+                phone_callback
+              </igx-icon>
+              <span>Call Back</span>
+            </button>
+            <button igxButton="outlined" type="button" (click)="deleteVoicemailMessage.toggle()" class="delete-voicemail">
+              <igx-icon class="icon_1">
+                delete_outline
+              </igx-icon>
+              <span>Delete Voicemail</span>
+            </button>
+            <button igxButton="outlined" type="button" (click)="snackbar.toggle()" class="save-audio">
+              <igx-icon class="icon_1">
+                download
+              </igx-icon>
+              <span>Save Audio</span>
+            </button>
+          </div>
+        </div>
+        <div class="row-layout row-layout_2">
+          <div class="row-layout row-layout_4">
+            <igx-chip class="chip-filter-all-2">
+              <igx-prefix>
+                <igx-icon class="icon_2">
+                  inbox
+                </igx-icon>
+              </igx-prefix>
+              All Messages (8)
+            </igx-chip>
+            <igx-chip class="chip-filter-all-2">
+              <igx-prefix>
+                <igx-icon class="icon_2">
+                  mark_email_unread
+                </igx-icon>
+              </igx-prefix>
+              Unheard (3)
+            </igx-chip>
+            <igx-chip class="chip-filter-all-2">
+              <igx-prefix>
+                <igx-icon class="icon_2">
+                  subtitles
+                </igx-icon>
+              </igx-prefix>
+              Transcribed (8)
+            </igx-chip>
+            <igx-chip class="chip-filter-all-2">
+              <igx-prefix>
+                <igx-icon class="icon_2">
+                  star
+                </igx-icon>
+              </igx-prefix>
+              Speed Dial (2)
+            </igx-chip>
+          </div>
+          <div class="row-layout row-layout_5">
+            <igx-icon class="icon_3">
+              cloud_queue
+            </igx-icon>
+            <p class="ig-typography__caption text">
+              Storage: 14 / 50 voicemails (28% quota)
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="column-layout voicemail-inbox-feed-and-player">
+        <div class="row-layout row-layout_6">
+          <div class="column-layout column-layout_3">
+            <div class="row-layout row-layout_7">
+              <h5 class="content">
+                Recorded Messages
+              </h5>
+              <p class="ig-typography__caption content">
+                8 total recordings
+              </p>
+            </div>
+            <igx-input-group type="search" class="input">
+              <igx-prefix>
+                <igx-icon class="icon_3">
+                  search
+                </igx-icon>
+              </igx-prefix>
+              <input type="search" [(ngModel)]="value" placeholder="Search Caller ID or speech text..." igxInput />
+              <label igxLabel>Search</label>
+            </igx-input-group>
+            <igx-list class="list">
+              <igx-list-item [selected]="this.listSelectedItem != null && this.listSelectedItem === '0'" (click)="listSelectedItem = '0'" class="sarah-jenkins">
+                <span igxListThumbnail>
+                  <igx-avatar shape="circle" class="avatar avatar_4">
+                    <igx-icon class="icon">
+                      record_voice_over
+                    </igx-icon>
+                  </igx-avatar>
+                </span>
+                <span igxListLineTitle>Sarah Jenkins</span>
+                <span igxListLineSubTitle>+1 (555) 382-9104 • Today, 10:42 AM</span>
+                <span igxListLine>
+                  <p class="ig-typography__body-2 text_1">
+                    Call Duration: 1m 24s • Priority Callback Request
+                  </p>
+                </span>
+                <span igxListAction>
+                  <igx-icon class="icon_4">
+                    play_arrow
+                  </igx-icon>
+                </span>
+              </igx-list-item>
+              <igx-list-item [selected]="this.listSelectedItem != null && this.listSelectedItem === '1'" (click)="listSelectedItem = '1'">
+                <span igxListThumbnail>
+                  <igx-avatar shape="circle" class="avatar_1 avatar_1_1">
+                    <igx-icon class="icon_5">
+                      voicemail
+                    </igx-icon>
+                  </igx-avatar>
+                </span>
+                <span igxListLineTitle>Dr. Marcus Vance</span>
+                <span igxListLineSubTitle>+1 (555) 219-8472 • Today, 8:15 AM</span>
+                <span igxListLine>
+                  <p class="ig-typography__body-2 content">
+                    Call Duration: 0m 48s • Telehealth Review Notice
+                  </p>
+                </span>
+                <span igxListAction>
+                  <igx-icon class="icon_6">
+                    play_arrow
+                  </igx-icon>
+                </span>
+              </igx-list-item>
+              <igx-list-item [selected]="this.listSelectedItem != null && this.listSelectedItem === '2'" (click)="listSelectedItem = '2'">
+                <span igxListThumbnail>
+                  <igx-avatar shape="circle" class="avatar_1 avatar_1_2">
+                    <igx-icon class="icon_5">
+                      voicemail
+                    </igx-icon>
+                  </igx-avatar>
+                </span>
+                <span igxListLineTitle>Elena Rostova</span>
+                <span igxListLineSubTitle>+1 (555) 904-1123 • Yesterday, 4:55 PM</span>
+                <span igxListLine>
+                  <p class="ig-typography__body-2 content">
+                    Call Duration: 2m 05s • Enterprise Contract Schedule
+                  </p>
+                </span>
+                <span igxListAction>
+                  <igx-icon class="icon_7">
+                    play_arrow
+                  </igx-icon>
+                </span>
+              </igx-list-item>
+              <igx-list-item [selected]="this.listSelectedItem != null && this.listSelectedItem === '3'" (click)="listSelectedItem = '3'">
+                <span igxListThumbnail>
+                  <igx-avatar shape="circle" class="avatar_2 avatar_2_1">
+                    <igx-icon class="icon_8">
+                      play_circle
+                    </igx-icon>
+                  </igx-avatar>
+                </span>
+                <span igxListLineTitle>David Chen</span>
+                <span igxListLineSubTitle>+1 (555) 723-4419 • Oct 24, 2:10 PM</span>
+                <span igxListLine>
+                  <p class="ig-typography__body-2 content">
+                    Call Duration: 1m 12s • Speed Dial Follow-up
+                  </p>
+                </span>
+                <span igxListAction>
+                  <igx-icon class="icon_9">
+                    done_all
+                  </igx-icon>
+                </span>
+              </igx-list-item>
+              <igx-list-item [selected]="this.listSelectedItem != null && this.listSelectedItem === '4'" (click)="listSelectedItem = '4'">
+                <span igxListThumbnail>
+                  <igx-avatar shape="circle" class="avatar_2 avatar_2_2">
+                    <igx-icon class="icon_8">
+                      play_circle
+                    </igx-icon>
+                  </igx-avatar>
+                </span>
+                <span igxListLineTitle>Apex Logistics Dispatch</span>
+                <span igxListLineSubTitle>+1 (800) 555-0199 • Oct 23, 11:30 AM</span>
+                <span igxListLine>
+                  <p class="ig-typography__body-2 content">
+                    Call Duration: 0m 35s • Office Hardware Shipment
+                  </p>
+                </span>
+                <span igxListAction>
+                  <igx-icon class="icon_9">
+                    done_all
+                  </igx-icon>
+                </span>
+              </igx-list-item>
+              <igx-list-item [selected]="this.listSelectedItem != null && this.listSelectedItem === '5'" (click)="listSelectedItem = '5'">
+                <span igxListThumbnail>
+                  <igx-avatar shape="circle" class="avatar_2 avatar_2_3">
+                    <igx-icon class="icon_10">
+                      warning
+                    </igx-icon>
+                  </igx-avatar>
+                </span>
+                <span igxListLineTitle>Unknown Caller (Spam Filtered)</span>
+                <span igxListLineSubTitle>+1 (555) 412-0091 • Oct 21, 9:02 AM</span>
+                <span igxListLine>
+                  <p class="ig-typography__body-2 content">
+                    Call Duration: 0m 18s • Telemarketing Voicemail
+                  </p>
+                </span>
+                <span igxListAction>
+                  <igx-icon class="icon_6">
+                    report
+                  </igx-icon>
+                </span>
+              </igx-list-item>
+            </igx-list>
+            <div class="row-layout row-layout_8">
+              <button igxButton="flat" type="button" (click)="snackbar.toggle()" class="mark-all-as-heard">
+                <igx-icon class="icon_1">
+                  done_all
+                </igx-icon>
+                <span>Mark All as Heard</span>
+              </button>
+              <button igxButton="flat" type="button" (click)="snackbar.toggle()" class="mark-all-as-heard">
+                <igx-icon class="icon_1">
+                  delete_sweep
+                </igx-icon>
+                <span>Empty Deleted</span>
+              </button>
+            </div>
+          </div>
+          <div class="column-layout audio-player-and-transcript-reader">
+            <div class="column-layout column-layout_4">
+              <div class="row-layout row-layout_9">
+                <div class="row-layout row-layout_10">
+                  <igx-avatar initials="SJ" shape="circle" class="avatar_3 avatar_3_1"></igx-avatar>
+                  <div class="column-layout column-layout_5">
+                    <div class="row-layout row-layout_11">
+                      <h5 class="content">
+                        Sarah Jenkins
+                      </h5>
+                      <igx-icon class="icon_11">
+                        verified
+                      </igx-icon>
+                    </div>
+                    <p class="ig-typography__body-2 text">
+                      Caller ID: +1 (555) 382-9104 • Corporate Telephony Direct
+                    </p>
+                  </div>
+                </div>
+                <div class="row-layout row-layout_12">
+                  <igx-badge type="info" value="TODAY, 10:42 AM" class="unheard"></igx-badge>
+                  <igx-badge value="DURATION: 1m 24s" class="unheard"></igx-badge>
+                </div>
+              </div>
+              <div class="row-layout row-layout_13">
+                <button igxButton="contained" type="button" (click)="initiateCallback.toggle()" class="call-back_1">
+                  <igx-icon class="icon">
+                    call
+                  </igx-icon>
+                  <span>Call Back</span>
+                </button>
+                <button igxButton="outlined" type="button" (click)="deleteVoicemailMessage.toggle()" class="delete-voicemail_1">
+                  <igx-icon class="icon_12">
+                    delete
+                  </igx-icon>
+                  <span>Delete Voicemail</span>
+                </button>
+                <button igxButton="outlined" type="button" (click)="snackbar.toggle()" class="save-audio_1">
+                  <igx-icon class="icon_12">
+                    file_download
+                  </igx-icon>
+                  <span>Save Audio</span>
+                </button>
+                <button igxButton="outlined" type="button" [routerLink]="[`/contacts`]" class="save-audio_1">
+                  <igx-icon class="icon_12">
+                    star
+                  </igx-icon>
+                  <span>Speed Dial #3</span>
+                </button>
+                <button igxButton="flat" type="button" (click)="snackbar.toggle()" class="archive">
+                  <igx-icon class="icon_5">
+                    archive
+                  </igx-icon>
+                  <span>Archive</span>
+                </button>
+              </div>
+            </div>
+            <igx-card class="audio-playback-waveform">
+              <igx-card-header>
+                <h3 igxCardHeaderTitle>
+                  Audio Playback &amp; Waveform
+                </h3>
+                <h5 igxCardHeaderSubtitle>
+                  Codec: AAC High Definition • Sample Rate: 44.1 kHz • Mono
+                </h5>
+              </igx-card-header>
+              <igx-card-content>
+                <div class="column-layout column-layout_6">
+                  <img src="/assets/audio-sound-wave-frequency-wav-301fdc7dc751.png" alt="" class="image" />
+                  <div class="column-layout column-layout_7">
+                    <igx-linear-bar [value]="43" [textVisibility]="false" [animationDuration]="500" class="false"></igx-linear-bar>
+                    <div class="row-layout row-layout_14">
+                      <p class="ig-typography__caption elapsed">
+                        00:36 (Elapsed)
+                      </p>
+                      <p class="ig-typography__caption content">
+                        -00:48 Remaining (Total Call Duration: 01:24)
+                      </p>
+                    </div>
+                  </div>
+                  <div class="row-layout row-layout_15">
+                    <div class="row-layout row-layout_16">
+                      <button igxIconButton="outlined" (click)="snackbar.toggle()" class="icon-button">
+                        <igx-icon class="icon_13">
+                          replay_10
+                        </igx-icon>
+                      </button>
+                      <button igxButton="contained" type="button" (click)="snackbar.toggle()" class="pause">
+                        <igx-icon class="icon">
+                          pause_circle_filled
+                        </igx-icon>
+                        <span>Pause</span>
+                      </button>
+                      <button igxIconButton="outlined" (click)="snackbar.toggle()" class="icon-button">
+                        <igx-icon class="icon_13">
+                          forward_10
+                        </igx-icon>
+                      </button>
+                    </div>
+                    <div class="row-layout row-layout_17">
+                      <igx-chip class="chip-filter-all-2">
+                        <igx-prefix>
+                          <igx-icon class="icon_2">
+                            speed
+                          </igx-icon>
+                        </igx-prefix>
+                        1.0x Speed
+                      </igx-chip>
+                      <igx-chip class="chip-filter-all-2">
+                        <igx-prefix>
+                          <igx-icon class="icon_2">
+                            volume_up
+                          </igx-icon>
+                        </igx-prefix>
+                        Speakerphone
+                      </igx-chip>
+                      <igx-chip class="chip-filter-all-2">
+                        <igx-prefix>
+                          <igx-icon class="icon_2">
+                            mic
+                          </igx-icon>
+                        </igx-prefix>
+                        Mute Inactive
+                      </igx-chip>
+                    </div>
+                  </div>
+                </div>
+              </igx-card-content>
+              <igx-card-actions>
+                <ng-container igxStart></ng-container>
+                <ng-container igxEnd></ng-container>
+              </igx-card-actions>
+            </igx-card>
+            <igx-card class="audio-playback-waveform">
+              <igx-card-header>
+                <h3 igxCardHeaderTitle>
+                  Automated Speech-to-Text Transcription
+                </h3>
+                <h5 igxCardHeaderSubtitle>
+                  Transcribed via Neural Telephony Engine • English (US) • 98.4% Confidence
+                </h5>
+              </igx-card-header>
+              <igx-card-content>
+                <div class="column-layout column-layout_8">
+                  <p class="content">
+                    "Hi Alex, this is Sarah Jenkins following up on the enterprise calling integration we discussed yesterday. We reviewed the caller ID forwarding protocols and the speed dial directory routing for our support team. Everything looks solid, but we need to confirm whether call recording and voicemail transcription compliance rules cover our international office lines. Could you please give me a call back at 555-382-9104 as soon as you are free? Thanks so much, speak soon!"
+                  </p>
+                  <div class="row-layout row-layout_18">
+                    <p class="ig-typography__overline content">
+                      ACTIONABLE ENTITIES DETECTED:
+                    </p>
+                    <igx-chip class="chip">
+                      <igx-prefix>
+                        <igx-icon class="icon_2">
+                          phone
+                        </igx-icon>
+                      </igx-prefix>
+                      +1 (555) 382-9104
+                    </igx-chip>
+                    <igx-chip class="chip">
+                      <igx-prefix>
+                        <igx-icon class="icon_2">
+                          fiber_manual_record
+                        </igx-icon>
+                      </igx-prefix>
+                      Call Recording
+                    </igx-chip>
+                    <igx-chip class="chip">
+                      <igx-prefix>
+                        <igx-icon class="icon_2">
+                          badge
+                        </igx-icon>
+                      </igx-prefix>
+                      Caller ID Forwarding
+                    </igx-chip>
+                  </div>
+                </div>
+              </igx-card-content>
+              <igx-card-actions>
+                <ng-container igxStart>
+                  <button igxButton="flat" type="button" (click)="snackbar.toggle()" class="copy-transcript">
+                    <igx-icon class="icon_1">
+                      content_copy
+                    </igx-icon>
+                    <span>Copy Transcript</span>
+                  </button>
+                  <button igxButton="flat" type="button" (click)="snackbar.toggle()" class="copy-transcript">
+                    <igx-icon class="icon_1">
+                      text_snippet
+                    </igx-icon>
+                    <span>Export Text</span>
+                  </button>
+                  <button igxButton="flat" type="button" (click)="snackbar.toggle()" class="report-error">
+                    <igx-icon class="icon_5">
+                      outlined_flag
+                    </igx-icon>
+                    <span>Report Error</span>
+                  </button>
+                </ng-container>
+                <ng-container igxEnd></ng-container>
+              </igx-card-actions>
+            </igx-card>
+          </div>
+        </div>
+      </div>
+      <div class="column-layout voicemail-triage-toolbar">
+        <div class="row-layout row-layout_19">
+          <div class="column-layout column-layout_5">
+            <h5 class="content">
+              Caller ID Intelligence &amp; Voicemail Context
+            </h5>
+            <p class="ig-typography__body-2 text">
+              Historical telephony parameters, voice recording retention, and routing rules for Sarah Jenkins
+            </p>
+          </div>
+          <div class="row-layout row-layout_20">
+            <igx-badge type="success" value="KEYPAD SYNC ACTIVE" class="unheard"></igx-badge>
+          </div>
+        </div>
+        <div class="row-layout row-layout_21">
+          <igx-card class="caller-id-verification">
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Caller ID Verification
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Direct Business Line
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_9">
+                <h5 class="content">
+                  Verified Inbound
+                </h5>
+                <p class="ig-typography__body-2 text">
+                  Matched with Corporate Directory: Sarah Jenkins, VP Accounts
+                </p>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="caller-id-verification">
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Total Call Duration
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Cumulative History
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_9">
+                <h5 class="content">
+                  14m 32s
+                </h5>
+                <p class="ig-typography__body-2 text">
+                  6 lifetime voice calls recorded with average duration 2m 25s
+                </p>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="caller-id-verification">
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Last Telephony Event
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Call Log Timeline
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_9">
+                <h5 class="content">
+                  Missed Call
+                </h5>
+                <p class="ig-typography__body-2 text">
+                  Preceded this voicemail by 42 seconds at 10:41 AM
+                </p>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="caller-id-verification">
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Speed Dial Routing
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Quick Keypad Access
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_9">
+                <h5 class="content">
+                  Speed Dial #3
+                </h5>
+                <p class="ig-typography__body-2 text">
+                  Long-press Keypad 3 triggers instant one-tap voice callback
+                </p>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+        </div>
+        <div class="row-layout row-layout_22">
+          <igx-switch [(ngModel)]="checked" class="auto-transcribe-incoming-voicemails">
+            Auto-transcribe incoming voicemails
+          </igx-switch>
+          <igx-switch [(ngModel)]="checked1" class="auto-transcribe-incoming-voicemails">
+            Email speech transcript copy
+          </igx-switch>
+          <igx-switch [(ngModel)]="checked2" class="auto-transcribe-incoming-voicemails">
+            Filter suspected telemarketer voicemails
+          </igx-switch>
+        </div>
+      </div>
+      <igx-dialog [closeOnOutsideSelect]="true" #initiateCallback class="initiate-callback">
+        <igx-dialog-title>
+          Initiate Callback
+        </igx-dialog-title>
+        <ng-container>
+          <div class="column-layout column-layout_6">
+            <p class="text_1">
+              Place an outgoing voice call to Sarah Jenkins at +1 (555) 382-9104 using your primary business line?
+            </p>
+            <div class="row-layout row-layout_23">
+              <igx-chip class="chip-filter-all-2">
+                <igx-prefix>
+                  <igx-icon class="icon_2">
+                    volume_up
+                  </igx-icon>
+                </igx-prefix>
+                Speakerphone
+              </igx-chip>
+              <igx-chip class="chip-filter-all-2">
+                <igx-prefix>
+                  <igx-icon class="icon_2">
+                    bluetooth
+                  </igx-icon>
+                </igx-prefix>
+                Bluetooth Headset
+              </igx-chip>
+              <igx-chip class="chip-filter-all-2">
+                <igx-prefix>
+                  <igx-icon class="icon_2">
+                    pause
+                  </igx-icon>
+                </igx-prefix>
+                Call on Hold Ready
+              </igx-chip>
+            </div>
+          </div>
+        </ng-container>
+        <igx-dialog-actions>
+          <button igxButton="flat" type="button" (click)="initiateCallback.toggle()" class="cancel">
+            Cancel
+          </button>
+          <button igxButton="contained" type="button" (click)="initiateCallback.toggle()" class="call-now">
+            <igx-icon class="icon">
+              call
+            </igx-icon>
+            <span>Call Now</span>
+          </button>
+        </igx-dialog-actions>
+      </igx-dialog>
+      <igx-dialog [closeOnOutsideSelect]="true" #deleteVoicemailMessage class="initiate-callback">
+        <igx-dialog-title>
+          Delete Voicemail Message
+        </igx-dialog-title>
+        <ng-container>
+          <div class="column-layout column-layout_10">
+            <p class="text_1">
+              Are you sure you want to permanently delete this voicemail from Sarah Jenkins (+1 (555) 382-9104)? This will remove the audio recording and automated transcription from cloud storage.
+            </p>
+            <p class="ig-typography__caption content">
+              Compliance notice: Standard Call Recording retention policies retain audit logs for 30 days.
+            </p>
+          </div>
+        </ng-container>
+        <igx-dialog-actions>
+          <button igxButton="flat" type="button" (click)="deleteVoicemailMessage.toggle()" class="cancel">
+            Keep Message
+          </button>
+          <button igxButton="contained" type="button" (click)="deleteVoicemailMessage.toggle()" class="delete-permanently">
+            <igx-icon class="icon_14">
+              delete
+            </igx-icon>
+            <span>Delete Permanently</span>
+          </button>
+        </igx-dialog-actions>
+      </igx-dialog>
+      <igx-snackbar actionText="Dismiss" (clicked)="snackbar.toggle()" #snackbar class="snackbar">
+        Voicemail audio file saved to device storage.
+      </igx-snackbar>
+    </div>
+  </div>
+</div>

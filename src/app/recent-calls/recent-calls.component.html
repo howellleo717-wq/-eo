@@ -1,0 +1,389 @@
+<div class="column-layout layout-recent-calls-root">
+  <div class="row-layout row-layout_1">
+    <div class="column-layout column-layout_1">
+      <div class="column-layout call-activity-kpi-metrics">
+        <div class="row-layout row-layout_2">
+          <div class="column-layout column-layout_2">
+            <h3 class="content">
+              Recent Calls
+            </h3>
+            <p class="text">
+              Inspect incoming, outgoing, and missed call logs with call duration details.
+            </p>
+          </div>
+          <div class="row-layout row-layout_3">
+            <button igxButton="contained" type="button" (click)="snackbar.toggle()" class="export-call-log">
+              <igx-icon class="icon">
+                file_download
+              </igx-icon>
+              <span>Export Call Log</span>
+            </button>
+            <button igxButton="outlined" type="button" (click)="clearCallHistory.toggle()" class="clear-history">
+              <igx-icon class="icon_1">
+                delete_sweep
+              </igx-icon>
+              <span>Clear History</span>
+            </button>
+          </div>
+        </div>
+        <div class="row-layout row-layout_4">
+          <igx-card class="total-call-volume">
+            <igx-card-header>
+              <div igxCardThumbnail>
+                <igx-avatar shape="rounded" class="avatar avatar_4">
+                  <igx-icon class="icon">
+                    phone
+                  </igx-icon>
+                </igx-avatar>
+              </div>
+              <h3 igxCardHeaderTitle>
+                Total Call Volume
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Today's aggregate logs
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_3">
+                <p class="content">
+                  48 Calls
+                </p>
+                <div class="row-layout row-layout_5">
+                  <igx-badge type="success" value="+14% vs yesterday" class="vs-yesterday"></igx-badge>
+                  <p class="ig-typography__caption content">
+                    32 answered · 16 dial out
+                  </p>
+                </div>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="total-call-volume">
+            <igx-card-header>
+              <div igxCardThumbnail>
+                <igx-avatar shape="rounded" class="avatar_1 avatar_1_1">
+                  <igx-icon class="icon_2">
+                    phone_missed
+                  </igx-icon>
+                </igx-avatar>
+              </div>
+              <h3 igxCardHeaderTitle>
+                Missed Calls
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Inbound calls with zero duration
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_3">
+                <p class="content">
+                  7 Missed
+                </p>
+                <div class="row-layout row-layout_5">
+                  <igx-badge type="error" value="4 Action Required" class="vs-yesterday"></igx-badge>
+                  <p class="ig-typography__caption content">
+                    3 voicemails pending
+                  </p>
+                </div>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="total-call-volume">
+            <igx-card-header>
+              <div igxCardThumbnail>
+                <igx-avatar shape="rounded" class="avatar_2 avatar_2_1">
+                  <igx-icon class="icon_3">
+                    timer
+                  </igx-icon>
+                </igx-avatar>
+              </div>
+              <h3 igxCardHeaderTitle>
+                Call Duration
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Cumulative connected airtime
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_3">
+                <p class="content">
+                  3h 42m
+                </p>
+                <div class="row-layout row-layout_5">
+                  <igx-badge type="info" value="Avg 4m 38s" class="vs-yesterday"></igx-badge>
+                  <p class="ig-typography__caption content">
+                    Longest: 28m 14s
+                  </p>
+                </div>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+        </div>
+      </div>
+      <div class="column-layout call-history-log-grid">
+        <div class="row-layout row-layout_6">
+          <div class="column-layout column-layout_4">
+            <h5 class="content">
+              Call History Log
+            </h5>
+            <p class="ig-typography__body-2 text">
+              Chronological records across all incoming, outgoing, and missed call events.
+            </p>
+          </div>
+          <button igxButton="flat" type="button" (click)="snackbar.toggle()" class="refresh-logs">
+            <igx-icon class="icon_1">
+              refresh
+            </igx-icon>
+            <span>Refresh Logs</span>
+          </button>
+        </div>
+        <div class="row-layout row-layout_7">
+          <igx-chip class="all-calls-4-8">
+            All Calls (48)
+          </igx-chip>
+          <igx-chip class="all-calls-4-8">
+            <igx-prefix>
+              <igx-icon class="icon_4">
+                phone_missed
+              </igx-icon>
+            </igx-prefix>
+            Missed Calls (7)
+          </igx-chip>
+          <igx-chip class="all-calls-4-8">
+            <igx-prefix>
+              <igx-icon class="icon_5">
+                phone_callback
+              </igx-icon>
+            </igx-prefix>
+            Incoming Calls (25)
+          </igx-chip>
+          <igx-chip class="all-calls-4-8">
+            <igx-prefix>
+              <igx-icon class="icon_5">
+                phone_forwarded
+              </igx-icon>
+            </igx-prefix>
+            Outgoing Calls (16)
+          </igx-chip>
+        </div>
+        <div class="row-layout row-layout_6">
+          <igx-input-group type="search" class="search-caller-id">
+            <igx-prefix>
+              <igx-icon class="icon_6">
+                search
+              </igx-icon>
+            </igx-prefix>
+            <input type="search" [(ngModel)]="value" placeholder="Filter by caller name or phone number..." igxInput />
+            <label igxLabel>Search Caller ID</label>
+          </igx-input-group>
+          <div class="row-layout row-layout_8">
+            <igx-select type="border" placeholder="All Types" [(ngModel)]="value1" class="call-type">
+              <igx-select-item value="1">
+                All Call Types
+              </igx-select-item>
+              <igx-select-item value="2">
+                Incoming
+              </igx-select-item>
+              <igx-select-item value="3">
+                Outgoing
+              </igx-select-item>
+              <igx-select-item value="4">
+                Missed Call
+              </igx-select-item>
+              <label igxLabel>Call Type</label>
+            </igx-select>
+            <igx-select type="border" placeholder="Today" [(ngModel)]="value2" class="call-type">
+              <igx-select-item value="1">
+                Today
+              </igx-select-item>
+              <igx-select-item value="2">
+                Yesterday
+              </igx-select-item>
+              <igx-select-item value="3">
+                Past 7 Days
+              </igx-select-item>
+              <igx-select-item value="4">
+                This Month
+              </igx-select-item>
+              <label igxLabel>Timeframe</label>
+            </igx-select>
+            <button igxButton="flat" type="button" (click)="snackbar.toggle()" class="refresh-logs">
+              <igx-icon class="icon_1">
+                clear
+              </igx-icon>
+              <span>Reset</span>
+            </button>
+          </div>
+        </div>
+        <igx-grid [data]="callLogCallLog" primaryKey="id" [allowFiltering]="true" filterMode="excelStyleFilter" width="100%" height="max-content" class="call-log-grid">
+          <igx-column field="id" dataType="number" header="id" [filterable]="true" [groupable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+          <igx-column field="callerName" dataType="string" header="callerName" [filterable]="true" [groupable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+          <igx-column field="phoneNumber" dataType="string" header="phoneNumber" [filterable]="true" [groupable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+          <igx-column field="callType" dataType="string" header="callType" [filterable]="true" [groupable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+          <igx-column field="timestamp" dataType="date" header="timestamp" [filterable]="true" [groupable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+          <igx-column field="durationSeconds" dataType="number" header="durationSeconds" [filterable]="true" [groupable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+          <igx-column field="isMissed" dataType="boolean" header="isMissed" [filterable]="true" [groupable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+        </igx-grid>
+      </div>
+      <div class="column-layout call-history-log-grid">
+        <div class="column-layout column-layout_5">
+          <h5 class="content">
+            Selected Call Inspection &amp; Direct Actions
+          </h5>
+          <p class="ig-typography__body-2 text">
+            Detailed Caller ID verification, connection parameters, and quick communication actions for the active selection.
+          </p>
+        </div>
+        <div class="row-layout row-layout_9">
+          <div class="column-layout column-layout_6">
+            <div class="row-layout row-layout_10">
+              <igx-avatar shape="circle" class="avatar_3 avatar_3_1">
+                <igx-icon class="icon">
+                  person
+                </igx-icon>
+              </igx-avatar>
+              <div class="column-layout column-layout_7">
+                <h6 class="content">
+                  Eleanor Vance
+                </h6>
+                <div class="row-layout row-layout_5">
+                  <p class="ig-typography__body-2 text_1">
+                    +1 (555) 382-9401
+                  </p>
+                  <igx-badge type="success" value="Verified Caller ID" class="vs-yesterday"></igx-badge>
+                </div>
+              </div>
+            </div>
+            <div class="column-layout column-layout_8">
+              <div class="row-layout row-layout_11">
+                <p class="ig-typography__caption content">
+                  Last Call Type
+                </p>
+                <p class="ig-typography__body-2 text_1">
+                  Incoming (Connected)
+                </p>
+              </div>
+              <div class="row-layout row-layout_11">
+                <p class="ig-typography__caption content">
+                  Call Timestamp
+                </p>
+                <p class="ig-typography__body-2 text_1">
+                  Today, 10:42 AM
+                </p>
+              </div>
+              <div class="row-layout row-layout_11">
+                <p class="ig-typography__caption content">
+                  Call Duration
+                </p>
+                <p class="ig-typography__body-2 text_1">
+                  8m 24s (504 sec)
+                </p>
+              </div>
+              <div class="row-layout row-layout_11">
+                <p class="ig-typography__caption content">
+                  Audio Route
+                </p>
+                <p class="ig-typography__body-2 text_1">
+                  Speakerphone
+                </p>
+              </div>
+              <div class="row-layout row-layout_11">
+                <p class="ig-typography__caption content">
+                  Call Recording
+                </p>
+                <p class="ig-typography__body-2 text_1">
+                  Audio Captured (1.8 MB)
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="column-layout column-layout_6">
+            <p class="content">
+              Direct Communication Actions
+            </p>
+            <div class="row-layout row-layout_12">
+              <button igxButton="contained" type="button" [routerLink]="[`/keypad`]" class="export-call-log">
+                <igx-icon class="icon">
+                  call
+                </igx-icon>
+                <span>Return Call</span>
+              </button>
+              <button igxButton="outlined" type="button" [routerLink]="[`/contacts`]" class="add-to-speed-dial">
+                <igx-icon class="icon_1">
+                  star
+                </igx-icon>
+                <span>Add to Speed Dial</span>
+              </button>
+              <button igxButton="outlined" type="button" (click)="snackbar.toggle()" class="add-to-speed-dial">
+                <igx-icon class="icon_1">
+                  chat
+                </igx-icon>
+                <span>Send Text</span>
+              </button>
+              <button igxButton="outlined" type="button" [routerLink]="[`/voicemail`]" class="add-to-speed-dial">
+                <igx-icon class="icon_1">
+                  voicemail
+                </igx-icon>
+                <span>Check Voicemail</span>
+              </button>
+              <button igxButton="outlined" type="button" (click)="snackbar.toggle()" class="block-number">
+                <igx-icon class="icon_1">
+                  block
+                </igx-icon>
+                <span>Block Number</span>
+              </button>
+            </div>
+            <div class="row-layout row-layout_13">
+              <igx-icon class="icon_7">
+                info
+              </igx-icon>
+              <p class="ig-typography__caption text">
+                One-tap callback routes directly via Keypad dialer with active Speakerphone, Mute, and Hold controls available.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <igx-dialog [closeOnOutsideSelect]="true" #clearCallHistory class="clear-call-history">
+        <igx-dialog-title>
+          Clear Call History
+        </igx-dialog-title>
+        <ng-container>
+          <div class="column-layout column-layout_9">
+            <p class="text_1">
+              Are you sure you want to permanently clear your call history? This will purge all incoming, outgoing, and Missed Call records from your call log.
+            </p>
+            <p class="ig-typography__caption text_2">
+              Warning: Call Duration metrics and associated Call Recording links will no longer be accessible from this device.
+            </p>
+          </div>
+        </ng-container>
+        <igx-dialog-actions>
+          <button igxButton="outlined" type="button" (click)="clearCallHistory.toggle()" class="cancel">
+            Cancel
+          </button>
+          <button igxButton="contained" type="button" (click)="clearCallHistory.toggle()" class="clear-all-records">
+            <igx-icon class="icon_2">
+              delete_forever
+            </igx-icon>
+            <span>Clear All Records</span>
+          </button>
+        </igx-dialog-actions>
+      </igx-dialog>
+      <igx-snackbar actionText="Dismiss" (clicked)="snackbar.toggle()" #snackbar class="snackbar">
+        Call history records exported to CSV file successfully.
+      </igx-snackbar>
+    </div>
+  </div>
+</div>

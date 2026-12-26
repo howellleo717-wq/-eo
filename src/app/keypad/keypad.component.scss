@@ -1,0 +1,665 @@
+:host {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+}
+.column-layout {
+  display: flex;
+  flex-direction: column;
+}
+.layout-keypad-root {
+  background-color: var(--ig-gray-50);
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout {
+  display: flex;
+}
+.row-layout_1 {
+  justify-content: center;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 0;
+  position: relative;
+  padding: 48px 32px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-shrink: 0;
+}
+.column-layout_1 {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 24px;
+  position: relative;
+  width: 100%;
+  min-width: 100%;
+  max-width: 1200px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.dialer-header-and-line-status {
+  background-color: var(--ig-surface-500);
+  border-color: var(--ig-gray-200);
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 12px;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  padding: 24px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_2 {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  align-content: flex-start;
+  gap: 16px 24px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_3 {
+  justify-content: flex-start;
+  align-items: center;
+  align-content: flex-start;
+  gap: 12px 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+}
+.column-layout_2 {
+  justify-content: flex-start;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 4px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+}
+.row-layout_4 {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  align-content: flex-start;
+  gap: 8px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+}
+.row-layout_5 {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  align-content: flex-start;
+  gap: 12px 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.telephone-keypad-matrix {
+  background-color: var(--ig-surface-500);
+  border-color: var(--ig-gray-200);
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 12px;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 20px;
+  position: relative;
+  padding: 24px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.column-layout_3 {
+  justify-content: flex-start;
+  align-items: center;
+  align-content: flex-start;
+  gap: 4px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_6 {
+  justify-content: center;
+  align-items: center;
+  align-content: flex-start;
+  gap: 0;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.column-layout_4 {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  max-width: 440px;
+  flex-grow: 1;
+  flex-basis: 440px;
+}
+.grid-layout {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(4, auto);
+  justify-items: stretch;
+  align-items: stretch;
+  gap: 12px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_7 {
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  align-content: flex-start;
+  gap: 12px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.column-layout_5 {
+  justify-content: flex-start;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 4px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_8 {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.microphone-input {
+  --background: var(--ig-surface-500);
+  --outline-color: var(--ig-gray-200);
+  height: max-content;
+  min-width: 320px;
+  max-width: 576px;
+  flex-grow: 1;
+  flex-basis: 220px;
+}
+.column-layout_6 {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 8px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+}
+.column-layout_7 {
+  background-color: var(--ig-gray-50);
+  border-color: var(--ig-gray-200);
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 8px;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  padding: 16px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_9 {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  align-content: flex-start;
+  gap: 12px 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.column-layout_8 {
+  justify-content: flex-start;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 2px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+}
+.row-layout_10 {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  align-content: flex-start;
+  gap: 16px 24px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.column-layout_9 {
+  justify-content: flex-start;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 2px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-basis: 180px;
+}
+.row-layout_11 {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  align-content: flex-start;
+  gap: 12px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.column-layout_10 {
+  justify-content: flex-start;
+  align-items: center;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+}
+.row-layout_12 {
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  align-content: flex-start;
+  gap: 8px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.column-layout_11 {
+  background-color: var(--ig-gray-50);
+  border-color: var(--ig-gray-200);
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 8px;
+  justify-content: center;
+  align-items: center;
+  align-content: flex-start;
+  gap: 2px;
+  position: relative;
+  padding: 12px 24px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_13 {
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  align-content: flex-start;
+  gap: 8px 12px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.image {
+  object-fit: cover;
+  border-radius: 18px;
+  width: 84px;
+  height: 84px;
+  min-width: 84px;
+  min-height: 84px;
+  max-width: 84px;
+  max-height: 84px;
+  flex-shrink: 0;
+}
+.vox-wave-cloud-calling {
+  color: var(--ig-surface-500-contrast);
+  height: max-content;
+  min-width: min-content;
+}
+.content {
+  color: var(--ig-gray-900);
+  height: max-content;
+  min-width: min-content;
+}
+.icon {
+  --size: 24px;
+  font-size: 24px;
+  width: 24px;
+  height: 24px;
+  color: var(--ig-gray-700);
+}
+.icon_1 {
+  color: var(--ig-surface-500-contrast);
+}
+.content_1 {
+  text-align: center;
+  color: var(--ig-gray-900);
+  height: max-content;
+  min-width: min-content;
+}
+.icon_2 {
+  color: var(--ig-primary-500-contrast);
+}
+.avatar {
+  --ig-size: var(--ig-size-medium);
+  --igx-avatar-background: var(--ig-error-500);
+}
+.icon_3 {
+  color: var(--ig-error-500-contrast);
+}
+.avatar_1 {
+  --ig-size: var(--ig-size-medium);
+  --igx-avatar-background: var(--ig-primary-500);
+}
+.avatar_2 {
+  --ig-size: var(--ig-size-medium);
+  --igx-avatar-background: var(--ig-warn-500);
+}
+.icon_4 {
+  color: var(--ig-warn-500-contrast);
+}
+.avatar_3 {
+  --ig-size: var(--ig-size-medium);
+  --igx-avatar-background: var(--ig-info-500);
+}
+.icon_5 {
+  color: var(--ig-info-500-contrast);
+}
+.content_2 {
+  color: var(--ig-gray-50-contrast);
+  height: max-content;
+  min-width: min-content;
+}
+.carrier-vo-lte-primary-sim-1 {
+  --ig-size: var(--ig-size-medium);
+  width: max-content;
+  height: max-content;
+}
+.icon_6 {
+  --size: 18px;
+  font-size: 18px;
+  width: 18px;
+  height: 18px;
+}
+.text_1 {
+  color: var(--ig-gray-800);
+  height: max-content;
+  min-width: min-content;
+}
+.icon_7 {
+  color: var(--ig-gray-50-contrast);
+}
+.avatar_4 {
+  --ig-size: var(--ig-size-large);
+  --igx-avatar-background: var(--ig-primary-500);
+}
+.text_2 {
+  text-align: center;
+  color: var(--ig-gray-700);
+  height: max-content;
+  min-width: min-content;
+}
+.icon_8 {
+  color: var(--ig-gray-800);
+}
+.icon_9 {
+  color: var(--ig-gray-700);
+}
+.avatar_5::part(base) {
+  --igx-avatar-color: var(--ig-error-500-contrast);
+}
+.avatar_1_1::part(base) {
+  --igx-avatar-color: var(--ig-primary-500-contrast);
+}
+.avatar_2_1::part(base) {
+  --igx-avatar-color: var(--ig-warn-500-contrast);
+}
+.avatar_3_1::part(base) {
+  --igx-avatar-color: var(--ig-info-500-contrast);
+}
+.avatar_4_1::part(base) {
+  --igx-avatar-color: var(--ig-primary-500-contrast);
+}
+.vo-lte-line-1-connected {
+  width: max-content;
+  height: max-content;
+}
+.active-voice-call {
+  position: absolute;
+}
+.snackbar {
+  height: max-content;
+  min-width: 344px;
+}
+.phone-number {
+  --ig-size: var(--ig-size-large);
+  height: max-content;
+  min-width: min-content;
+  flex-grow: 1;
+  flex-basis: 320px;
+}
+.clear-number {
+  --foreground: var(--ig-surface-500-contrast);
+  --border-color: var(--ig-gray-300);
+  --ig-size: var(--ig-size-large);
+  height: max-content;
+  flex-shrink: 0;
+}
+.voicemail {
+  --foreground: var(--ig-gray-900);
+  --border-color: var(--ig-gray-300);
+  --ig-size: var(--ig-size-large);
+  height: 64px;
+  min-height: 64px;
+  max-height: 64px;
+  grid-column-start: 1;
+  grid-row-start: 1;
+}
+.abc {
+  --foreground: var(--ig-gray-900);
+  --border-color: var(--ig-gray-300);
+  --ig-size: var(--ig-size-large);
+  height: 64px;
+  min-height: 64px;
+  max-height: 64px;
+  grid-column-start: 2;
+  grid-row-start: 1;
+}
+.def {
+  --foreground: var(--ig-gray-900);
+  --border-color: var(--ig-gray-300);
+  --ig-size: var(--ig-size-large);
+  height: 64px;
+  min-height: 64px;
+  max-height: 64px;
+  grid-column-start: 3;
+  grid-row-start: 1;
+}
+.ghi {
+  --foreground: var(--ig-gray-900);
+  --border-color: var(--ig-gray-300);
+  --ig-size: var(--ig-size-large);
+  height: 64px;
+  min-height: 64px;
+  max-height: 64px;
+  grid-column-start: 1;
+  grid-row-start: 2;
+}
+.jkl {
+  --foreground: var(--ig-gray-900);
+  --border-color: var(--ig-gray-300);
+  --ig-size: var(--ig-size-large);
+  height: 64px;
+  min-height: 64px;
+  max-height: 64px;
+  grid-column-start: 2;
+  grid-row-start: 2;
+}
+.mno {
+  --foreground: var(--ig-gray-900);
+  --border-color: var(--ig-gray-300);
+  --ig-size: var(--ig-size-large);
+  height: 64px;
+  min-height: 64px;
+  max-height: 64px;
+  grid-column-start: 3;
+  grid-row-start: 2;
+}
+.pqrs {
+  --foreground: var(--ig-gray-900);
+  --border-color: var(--ig-gray-300);
+  --ig-size: var(--ig-size-large);
+  height: 64px;
+  min-height: 64px;
+  max-height: 64px;
+  grid-column-start: 1;
+  grid-row-start: 3;
+}
+.tuv {
+  --foreground: var(--ig-gray-900);
+  --border-color: var(--ig-gray-300);
+  --ig-size: var(--ig-size-large);
+  height: 64px;
+  min-height: 64px;
+  max-height: 64px;
+  grid-column-start: 2;
+  grid-row-start: 3;
+}
+.wxyz {
+  --foreground: var(--ig-gray-900);
+  --border-color: var(--ig-gray-300);
+  --ig-size: var(--ig-size-large);
+  height: 64px;
+  min-height: 64px;
+  max-height: 64px;
+  grid-column-start: 3;
+  grid-row-start: 3;
+}
+.tone {
+  --foreground: var(--ig-gray-900);
+  --border-color: var(--ig-gray-300);
+  --ig-size: var(--ig-size-large);
+  height: 64px;
+  min-height: 64px;
+  max-height: 64px;
+  grid-column-start: 1;
+  grid-row-start: 4;
+}
+.button {
+  --foreground: var(--ig-gray-900);
+  --border-color: var(--ig-gray-300);
+  --ig-size: var(--ig-size-large);
+  height: 64px;
+  min-height: 64px;
+  max-height: 64px;
+  grid-column-start: 2;
+  grid-row-start: 4;
+}
+.hold {
+  --foreground: var(--ig-gray-900);
+  --border-color: var(--ig-gray-300);
+  --ig-size: var(--ig-size-large);
+  height: 64px;
+  min-height: 64px;
+  max-height: 64px;
+  grid-column-start: 3;
+  grid-row-start: 4;
+}
+.start-call {
+  --foreground: var(--ig-primary-500-contrast);
+  --background: var(--ig-primary-500);
+  --ig-size: var(--ig-size-large);
+  height: 52px;
+  min-width: 170px;
+  min-height: 52px;
+  max-height: 52px;
+  flex: 1 0 170px;
+}
+.redial-last {
+  --foreground: var(--ig-surface-500-contrast);
+  --border-color: var(--ig-gray-300);
+  --ig-size: var(--ig-size-large);
+  height: 52px;
+  min-width: 140px;
+  min-height: 52px;
+  max-height: 52px;
+  flex: 1 0 140px;
+}
+.mute-microphone {
+  width: max-content;
+  height: max-content;
+}
+.start-call_1 {
+  --foreground: var(--ig-primary-500-contrast);
+  --background: var(--ig-primary-500);
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+  flex-shrink: 0;
+}
+.speed-dial {
+  --foreground: var(--ig-gray-50-contrast);
+  --border-color: var(--ig-gray-300);
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+  flex-shrink: 0;
+}
+.icon-button {
+  --foreground: var(--ig-primary-500-contrast);
+  --background: var(--ig-primary-500);
+  --ig-size: var(--ig-size-medium);
+}
+.icon-button_1 {
+  --foreground: var(--ig-gray-800);
+  --ig-size: var(--ig-size-medium);
+}
+.minimize {
+  --foreground: var(--ig-gray-700);
+  --border-color: var(--ig-gray-300);
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+}
+.end-call {
+  --foreground: var(--ig-error-500-contrast);
+  --background: var(--ig-error-500);
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+}

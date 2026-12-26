@@ -1,0 +1,27 @@
+<div class="main-view-container">
+  <router-outlet></router-outlet>
+</div>
+<igx-navbar class="top-nav-bar">
+  <igx-navbar-title class="navbar-content">
+    <div class="row-layout brand-container">
+      <igx-icon class="brand-icon">
+        phone
+      </igx-icon>
+      <h6 class="brand-title">
+        Dialer
+      </h6>
+    </div>
+    <button igxButton="flat" type="button" [routerLink]="[`/keypad`]" class="nav-btn-keypad">
+      Keypad
+    </button>
+    <button igxButton="flat" type="button" [routerLink]="[`/recent-calls`]" class="nav-btn-keypad">
+      Recent Calls
+    </button>
+    <button igxButton="flat" type="button" [routerLink]="[`/contacts`]" class="nav-btn-keypad">
+      Contacts
+    </button>
+    <button igxButton="flat" type="button" [routerLink]="[`/voicemail`]" class="nav-btn-keypad">
+      Voicemail
+    </button>
+  </igx-navbar-title>
+</igx-navbar>
